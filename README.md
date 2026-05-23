@@ -4,7 +4,7 @@ Personal development environment, hardware configuration and engineering workflo
 
 This repository explains how my workspace is organized, what tools I use, which workloads run on each machine and why a local-first setup is important for my work.
 
-> Public workspace showcase. Screenshots and photos should be sanitized before publishing: no product IDs, license keys, private paths, private IPs, tokens, client data or personal documents.
+> Public workspace showcase with sanitized photos, system views and workflow notes. Private identifiers, client data, secrets and production details are not included.
 
 ## Who I Am
 
@@ -32,7 +32,7 @@ Examples of my current and recent work:
 - AI CRM + SED platform with FastAPI, PostgreSQL, Redis, WebSocket, RAG, PDF workflow, RBAC and Docker deployment;
 - FLUX2DEV local inference and LoRA training workflow with ComfyUI and AI-Toolkit;
 - local voice assistant prototype with STT, TTS, LLM orchestration and desktop automation;
-- open-source developer tools planned around WebSocket debugging, fake UI/demo screens and local-first workflows.
+- open-source developer tools around WebSocket debugging, fake UI/demo screens and local-first workflows.
 
 ## Workspace Overview
 
@@ -126,7 +126,7 @@ Remote work also allows me to use my local infrastructure directly: GPU workload
 
 I also use a portable laptop setup when traveling or working outside of my main environment.
 
-The laptop is not meant to replace the desktop workstation for heavy workloads. Its role is continuity: development, communication, repository management, monitoring and urgent fixes while I am away from the main setup.
+The laptop complements the desktop workstation by covering continuity tasks: development, communication, repository management, monitoring and urgent fixes while I am away from the main setup.
 
 ### Laptop Setup
 
@@ -338,30 +338,20 @@ I prefer:
 | [GADE CLOUD Showcase](https://github.com/DenisGeide/gade-cloud-showcase) | Commercial VPN SaaS platform and Telegram ecosystem showcase |
 | [FLUX2DEV LoRA Pipeline](https://github.com/DenisGeide/flux2dev-lora-pipeline-showcase) | Local FLUX2DEV inference and LoRA training workflow showcase |
 | [Image Inpainting Cleanup](https://github.com/DenisGeide/image-inpainting-cleanup-showcase) | ComfyUI inpainting workflow for authorized image cleanup and background reconstruction |
+| [SocketLens](https://github.com/DenisGeide/socketlens) | Open-source WebSocket debugger for inspecting, filtering and replaying realtime traffic |
 
-## Image Slots
+## Workspace Media
 
-Place public images in the `images/` folder using these exact names:
+The media section shows the physical workspace and sanitized system views for both development machines.
 
-```text
-images/desktop-setup.jpg
-images/desktop-system-1.png
-images/desktop-system-2.png
-images/laptop-setup.jpg
-images/laptop-system-1.png
-images/laptop-system-2.png
-```
-
-Recommended content:
-
-- `desktop-setup.jpg`: physical desktop/workplace photo;
-- `desktop-system-1.png`: sanitized Windows system overview;
-- `desktop-system-2.png`: sanitized performance/GPU/RAM screenshot;
-- `laptop-setup.jpg`: laptop/workplace photo;
-- `laptop-system-1.png`: sanitized Windows system overview;
-- `laptop-system-2.png`: sanitized performance/GPU/RAM screenshot.
-
-More details: [docs/image-checklist.md](docs/image-checklist.md)
+| Media | Purpose |
+|---|---|
+| `images/desktop-setup.jpg` | main workstation photo |
+| `images/desktop-system-1.png` | desktop system overview |
+| `images/desktop-system-2.png` | desktop performance, GPU and memory view |
+| `images/laptop-setup.jpg` | mobile workstation photo |
+| `images/laptop-system-1.png` | laptop system overview |
+| `images/laptop-system-2.png` | laptop performance, GPU and memory view |
 
 ## Repository Structure
 
@@ -372,9 +362,7 @@ denis-geide-workspace/
 |-- .gitignore
 |-- docs/
 |   |-- hardware-and-environment.md
-|   |-- workflow.md
-|   |-- image-checklist.md
-|   +-- security-and-sanitization.md
+|   +-- workflow.md
 +-- images/
     |-- README.md
     |-- desktop-setup.jpg
