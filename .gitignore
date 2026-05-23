@@ -1,0 +1,25 @@
+# Local/private materials
+private/
+raw/
+originals/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment/secrets
+.env
+.env.*
+*.key
+*.pem
+*.secret
+
+# Large/generated files
+tmp/
+cache/
+outputs/
+*.zip
+*.7z
+*.rar
