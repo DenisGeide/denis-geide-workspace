@@ -205,6 +205,7 @@ This balance allows me to stay productive both at home and while traveling.
 
 - Python
 - FastAPI
+- Pydantic
 - Asyncio
 - aiohttp
 - aiogram
@@ -218,6 +219,9 @@ This balance allows me to stay productive both at home and while traveling.
 
 - Tauri
 - Rust
+- PySide6
+- Tkinter
+- Windows API
 - native desktop tooling
 - Windows integrations
 
@@ -259,11 +263,17 @@ This balance allows me to stay productive both at home and while traveling.
 - LLM integrations
 - RAG pipelines
 - Ollama
+- Open WebUI
+- Codex
+- Qwen Code
 - Whisper / STT
 - TTS systems
 - LoRA
 - ComfyUI
 - FLUX
+- Gemini
+- Runway
+- DaVinci Resolve
 - local AI workflows
 - inference pipelines
 
@@ -278,6 +288,8 @@ This balance allows me to stay productive both at home and while traveling.
 - environment management
 - local infrastructure
 - deployment pipelines
+- GitHub Actions
+- PyInstaller
 
 ### Security
 
@@ -300,6 +312,17 @@ This balance allows me to stay productive both at home and while traveling.
 - Windows Terminal
 - Postman
 - OBS Studio
+
+### Integrations
+
+- Telegram Bot API and Telegram Mini Apps
+- YooKassa
+- Shopify CSV workflows
+- TP-Link Tapo
+- Marzban
+- Xray / VLESS / REALITY
+
+> The technologies above reflect tools I have used across real projects, prototypes, infrastructure, and experiments. My depth of experience varies across the stack, and this list is not a claim of equal or expert-level mastery of every technology.
 
 ## Current Focus
 
